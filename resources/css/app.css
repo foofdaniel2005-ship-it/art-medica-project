@@ -1,0 +1,283 @@
+@import 'tailwindcss';
+@import '../../vendor/livewire/flux/dist/flux.css';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/flux-pro/stubs/**/*.blade.php';
+@source '../../vendor/livewire/flux/stubs/**/*.blade.php';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: 'Onest', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-zinc-50: #fafafa;
+    --color-zinc-100: #f5f5f5;
+    --color-zinc-200: #e5e5e5;
+    --color-zinc-300: #d4d4d4;
+    --color-zinc-400: #a3a3a3;
+    --color-zinc-500: #737373;
+    --color-zinc-600: #525252;
+    --color-zinc-700: #404040;
+    --color-zinc-800: #262626;
+    --color-zinc-900: #171717;
+    --color-zinc-950: #0a0a0a;
+
+    --color-accent: var(--color-neutral-800);
+    --color-accent-content: var(--color-neutral-800);
+    --color-accent-foreground: var(--color-white);
+}
+
+@layer theme {
+    .dark {
+        --color-accent: var(--color-white);
+        --color-accent-content: var(--color-white);
+        --color-accent-foreground: var(--color-neutral-800);
+    }
+}
+
+@layer base {
+
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentColor);
+    }
+
+    body {
+        font-family: 'Onest', sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+    }
+}
+
+[data-flux-field]:not(ui-radio, ui-checkbox) {
+    @apply grid gap-2;
+}
+
+[data-flux-label] {
+    @apply !mb-0 !leading-tight;
+}
+
+input:focus[data-flux-control],
+textarea:focus[data-flux-control],
+select:focus[data-flux-control] {
+    @apply outline-hidden ring-2 ring-accent ring-offset-2 ring-offset-accent-foreground;
+}
+
+/* Типографика Onest из UI-кита Figma */
+.title-l-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 82px;
+}
+
+.title-m-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 62px;
+}
+
+.title-m-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 62px;
+}
+
+.title-s-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 52px;
+}
+
+.title-s-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 52px;
+}
+
+.subtitle-l-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 44px;
+}
+
+.subtitle-l-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+}
+
+.subtitle-m-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 40px;
+}
+
+.subtitle-m-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 40px;
+}
+
+.subtitle-s-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 36px;
+}
+
+.subtitle-s-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 36px;
+}
+
+.body-l-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.body-l-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.body-m-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.body-m-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.body-s-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.body-s-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.body-xs-medium {
+    font-family: 'Onest', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.body-xs-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.body-xxs-regular {
+    font-family: 'Onest', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+/* Палитра проекта */
+:root {
+    --color-bg-light: #F4F7FF;
+    --color-accent: #91B5D5;
+    --color-dark: #212529;
+    --color-white: #FFFFFF;
+    --color-brown: #37241B;
+}
+
+.bg-brand-light {
+    background-color: #F4F7FF;
+}
+
+.bg-brand-accent {
+    background-color: #91B5D5;
+}
+
+.bg-brand-dark {
+    background-color: #212529;
+}
+
+.bg-brand-brown {
+    background-color: #37241B;
+}
+
+.text-brand-dark {
+    color: #212529;
+}
+
+.text-brand-accent {
+    color: #91B5D5;
+}
+
+.text-brand-brown {
+    color: #37241B;
+}
+
+html.accessibility-mode {
+    filter: grayscale(100%) contrast(120%);
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.art-container {
+    width: 100%;
+    max-width: 1920px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+@media (min-width: 500px)  { .art-container { padding-left: 24px; padding-right: 24px; } }
+@media (min-width: 650px)  { .art-container { padding-left: 32px; padding-right: 32px; } }
+@media (min-width: 800px)  { .art-container { padding-left: 40px; padding-right: 40px; } }
+@media (min-width: 950px)  { .art-container { padding-left: 48px; padding-right: 48px; } }
+@media (min-width: 1100px) { .art-container { padding-left: 56px; padding-right: 56px; } }
+@media (min-width: 1250px) { .art-container { padding-left: 64px; padding-right: 64px; } }
+@media (min-width: 1400px) { .art-container { padding-left: 76px; padding-right: 76px; } }
+@media (min-width: 1550px) { .art-container { padding-left: 88px; padding-right: 88px; } }
+@media (min-width: 1700px) { .art-container { padding-left: 100px; padding-right: 100px; } }

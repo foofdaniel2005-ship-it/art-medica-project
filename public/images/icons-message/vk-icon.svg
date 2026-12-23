@@ -1,0 +1,17 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_1219_10931)">
+<use xlink:href="#stroke0_1219_10931" fill="url(#paint0_linear_1219_10931)"/>
+<use xlink:href="#stroke0_1219_10931" fill="#0077FF"/>
+<path d="M29.4475 39.7888C18.3704 39.7888 12.0523 32.0442 11.7891 19.1572H17.3377C17.52 28.6159 21.6105 32.6224 24.8505 33.4486V19.1572H30.0753V27.3148C33.2749 26.9637 36.6361 23.2464 37.7701 19.1572H42.9949C42.1241 24.1964 38.479 27.9137 35.887 29.442C38.479 30.6811 42.6306 33.9235 44.2101 39.7888H38.4588C37.2235 35.8649 34.1457 32.829 30.0753 32.4159V39.7888H29.4475Z" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1219_10931" x1="28" y1="-0.000976562" x2="28" y2="55.999" gradientUnits="userSpaceOnUse">
+<stop stop-color="#61FD7D"/>
+<stop offset="1" stop-color="#26D044"/>
+</linearGradient>
+<clipPath id="clip0_1219_10931">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+<path id="stroke0_1219_10931" d="M28 55.999C43.464 55.999 56 43.463 56 27.999C56 12.5351 43.464 -0.000976562 28 -0.000976562C12.536 -0.000976562 0 12.5351 0 27.999C0 43.463 12.536 55.999 28 55.999Z"/>
+</defs>
+</svg>
